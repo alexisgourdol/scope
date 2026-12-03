@@ -1,15 +1,10 @@
 # Scope
 
+> **Scope now lives at [scope.uaidata.io](https://scope.uaidata.io).** This repo is the archived v2 (SQLite, single-user) and is no longer maintained.
+
 A self-hostable, open-source single-user issue tracker — built with Claude Code.
 
 Scope is a personal project management tool inspired by Linear's clean design, stripped down to the features that actually matter for solo work: issues, projects, statuses, and keyboard shortcuts. No accounts, no infra — just clone, set two env vars, and deploy.
-
-## Live demo
-
-**[scope-gamma-seven.vercel.app](https://scope-gamma-seven.vercel.app)**
-
-Password: `scopedemo`
-In demo mode, creating and modifying is restricted.
 
 ## Features
 
